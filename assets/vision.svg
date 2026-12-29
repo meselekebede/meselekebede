@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="170" viewBox="0 0 520 170" role="img">
+<title>Waste sorting · COMPUTER VISION</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#091324"/><stop offset="1" stop-color="#102949"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#4588ff" stop-opacity="0"/><stop offset=".45" stop-color="#679dff"/><stop offset="1" stop-color="#54ffcf"/></linearGradient>
+<clipPath id="frame"><rect width="520" height="170" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)"><rect width="520" height="170" fill="url(#bg)"/>
+<circle cx="342.0" cy="10.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="342.0" cy="28.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="342.0" cy="46.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="342.0" cy="64.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="342.0" cy="82.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="342.0" cy="100.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="342.0" cy="118.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="342.0" cy="136.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="342.0" cy="154.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="360.0" cy="10.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="360.0" cy="28.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="360.0" cy="46.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="360.0" cy="64.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="360.0" cy="82.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="360.0" cy="100.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="360.0" cy="118.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="360.0" cy="136.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="360.0" cy="154.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="378.0" cy="10.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="378.0" cy="28.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="378.0" cy="46.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="378.0" cy="64.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="378.0" cy="82.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="378.0" cy="100.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="378.0" cy="118.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="378.0" cy="136.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="378.0" cy="154.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="396.0" cy="10.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="396.0" cy="28.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="396.0" cy="46.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="396.0" cy="64.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="396.0" cy="82.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="396.0" cy="100.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="396.0" cy="118.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="396.0" cy="136.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="396.0" cy="154.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="414.0" cy="10.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="414.0" cy="28.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="414.0" cy="46.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="414.0" cy="64.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="414.0" cy="82.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="414.0" cy="100.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="414.0" cy="118.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="414.0" cy="136.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="414.0" cy="154.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="432.0" cy="10.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="432.0" cy="28.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="432.0" cy="46.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="432.0" cy="64.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="432.0" cy="82.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="432.0" cy="100.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="432.0" cy="118.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="432.0" cy="136.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="432.0" cy="154.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="450.0" cy="10.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="450.0" cy="28.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="450.0" cy="46.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="450.0" cy="64.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="450.0" cy="82.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="450.0" cy="100.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="450.0" cy="118.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="450.0" cy="136.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="450.0" cy="154.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="468.0" cy="10.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="468.0" cy="28.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="468.0" cy="46.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="468.0" cy="64.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="468.0" cy="82.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="468.0" cy="100.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="468.0" cy="118.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="468.0" cy="136.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="468.0" cy="154.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="486.0" cy="10.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="486.0" cy="28.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="486.0" cy="46.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="486.0" cy="64.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="486.0" cy="82.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="486.0" cy="100.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="486.0" cy="118.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="486.0" cy="136.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="486.0" cy="154.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="504.0" cy="10.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="504.0" cy="28.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="504.0" cy="46.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="504.0" cy="64.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="504.0" cy="82.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="504.0" cy="100.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="504.0" cy="118.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="504.0" cy="136.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="504.0" cy="154.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="522.0" cy="10.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="522.0" cy="28.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="522.0" cy="46.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="522.0" cy="64.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="522.0" cy="82.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="522.0" cy="100.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="522.0" cy="118.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="522.0" cy="136.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<circle cx="522.0" cy="154.0" r="1.2" fill="#a6bcd5" opacity="0.3"/>
+<polyline points="371.0,21.0 349.0,21.0 349.0,43.0" stroke="#60f2d3" stroke-width="4" opacity="1" fill="none" />
+<polyline points="463.0,21.0 485.0,21.0 485.0,43.0" stroke="#60f2d3" stroke-width="4" opacity="1" fill="none" />
+<polyline points="371.0,149.0 349.0,149.0 349.0,127.0" stroke="#60f2d3" stroke-width="4" opacity="1" fill="none" />
+<polyline points="463.0,149.0 485.0,149.0 485.0,127.0" stroke="#60f2d3" stroke-width="4" opacity="1" fill="none" />
+<polyline points="417.0,40.0 468.0,66.0 417.0,92.0 366.0,66.0 417.0,40.0" stroke="#60f2d3" stroke-width="3" opacity="1" fill="none" />
+<polyline points="417.0,56.0 468.0,82.0 417.0,108.0 366.0,82.0 417.0,56.0" stroke="#7aafff" stroke-width="3" opacity="1" fill="none" />
+<polyline points="417.0,72.0 468.0,98.0 417.0,124.0 366.0,98.0 417.0,72.0" stroke="#f4f8ff" stroke-width="3" opacity="1" fill="none" />
+<text x="27" y="52" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1.7" fill="#60f2d3" text-anchor="start">03   /   COMPUTER VISION</text>
+<text x="26" y="112" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" letter-spacing="-1" fill="#f4f8ff" text-anchor="start">Waste sorting</text>
+</g></svg>
