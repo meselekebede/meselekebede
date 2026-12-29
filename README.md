@@ -4,7 +4,7 @@
   <a href="https://mesele-kebede-sharew.vercel.app/"><b>Portfolio ↗</b></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/mesele-kebede-sharew-34516217a/"><b>LinkedIn ↗</b></a> &nbsp; · &nbsp;
   <a href="#selected-work"><b>Projects ↓</b></a> &nbsp; · &nbsp;
-  <a href="#project-activity"><b>Activity ↓</b></a>
+  <a href="#github-stats"><b>Stats ↓</b></a>
 </p>
 
 I’m **Mesele Kebede Sharew**, Business Development Manager at **Farka Technology**. I work with universities, hospitals and public institutions to turn everyday workflow problems into software proposals and product demonstrations.
@@ -34,11 +34,26 @@ I’m studying whether the order of these steps matters. I compare how highly ea
 
 </details>
 
+## GitHub stats
+
+[![GitHub overview with current and best contribution streaks, active days, stars and language shares. Open the full-size chart.](assets/overview.svg)](assets/overview.svg)
+
+<details>
+<summary>How the stats are calculated · refreshed every six hours</summary>
+
+- **Contributions and active days** come from my public GitHub calendar over the past 365 days. Each dot represents one of the last 28 days, with today on the right.
+- **Current streak** counts consecutive active days through today or yesterday, giving today time to finish. The best streak covers the same 365-day window.
+- **Public repos** includes forks. Stars and language shares cover my own public repositories excluding forks. GitHub counts bytes by language, including notebooks. These shares describe repository contents, not skill levels.
+
+[View the refresh history](https://github.com/meselekebede/meselekebede/actions/workflows/activity.yml)
+
+</details>
+
 ## Project activity
 
 [![Weekly commit counts on the default branches of the four featured public projects](assets/activity.svg)](assets/activity.svg)
 
-Each square covers seven days starting on the date above it. Counts include all contributors to each default branch. Empty squares mean zero commits. [Updated weekly with GitHub Actions](https://github.com/meselekebede/meselekebede/actions/workflows/activity.yml).
+Each square covers seven days starting on the date above it. Counts include all contributors to each default branch. Empty squares mean zero commits. [Updated with GitHub Actions](https://github.com/meselekebede/meselekebede/actions/workflows/activity.yml).
 
 ## Get in touch
 

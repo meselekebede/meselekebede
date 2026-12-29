@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img">
+<title>16 Public repos, 17 Contributions, 4 Active days, 0 Stars earned. Current streak 1, best 1. Python 60.6%, Jupyter Notebook 37.0%, HTML 1.9%, PowerShell 0.3%, Other 0.3%</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#091324"/><stop offset="1" stop-color="#102949"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#4588ff" stop-opacity="0"/><stop offset=".45" stop-color="#679dff"/><stop offset="1" stop-color="#54ffcf"/></linearGradient>
+<clipPath id="frame"><rect width="1100" height="520" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)"><rect width="1100" height="520" fill="url(#bg)"/>
+<text x="39" y="51" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#60f2d3" text-anchor="start">GITHUB OVERVIEW</text>
+<text x="1061" y="51" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="end">29 Dec 2026</text>
+<text x="40" y="126" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="-1" fill="#f4f8ff" text-anchor="start">16</text>
+<text x="40" y="164" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="start">Public repos</text>
+<text x="308" y="126" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="-1" fill="#f4f8ff" text-anchor="start">17</text>
+<text x="308" y="164" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="start">Contributions</text>
+<polyline points="274.0,89.0 274.0,163.0" stroke="#294363" stroke-width="2" opacity="1" fill="none" />
+<text x="576" y="126" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="-1" fill="#f4f8ff" text-anchor="start">4</text>
+<text x="576" y="164" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="start">Active days</text>
+<polyline points="542.0,89.0 542.0,163.0" stroke="#294363" stroke-width="2" opacity="1" fill="none" />
+<text x="844" y="126" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="-1" fill="#f4f8ff" text-anchor="start">0</text>
+<text x="844" y="164" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="start">Stars earned</text>
+<polyline points="810.0,89.0 810.0,163.0" stroke="#294363" stroke-width="2" opacity="1" fill="none" />
+<polyline points="38.0,200.0 1062.0,200.0" stroke="#294363" stroke-width="2" opacity="1" fill="none" />
+<polyline points="476.0,236.0 476.0,487.0" stroke="#294363" stroke-width="2" opacity="1" fill="none" />
+<text x="39" y="251" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="1.8" fill="#60f2d3" text-anchor="start">CONTRIBUTION STREAK</text>
+<text x="514" y="251" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="1.8" fill="#60f2d3" text-anchor="start">LANGUAGE MIX</text>
+<text x="39" y="334" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="0" fill="#60f2d3" text-anchor="start">1</text>
+<text x="80" y="332" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="start">day</text>
+<text x="39" y="369" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#f4f8ff" text-anchor="start">Current</text>
+<text x="231" y="334" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="0" fill="#f4f8ff" text-anchor="start">1</text>
+<text x="272" y="332" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="start">day</text>
+<text x="231" y="369" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#f4f8ff" text-anchor="start">Best in 365 days</text>
+<circle cx="45.0" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="59.1" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="73.2" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="87.3" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="101.4" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="115.5" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="129.6" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="143.7" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="157.8" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="171.9" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="186.0" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="200.1" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="214.2" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="228.3" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="242.4" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="256.5" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="270.6" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="284.7" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="298.8" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="312.9" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="327.0" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="341.1" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="355.2" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="369.3" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="383.4" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="397.5" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="411.6" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="425.7" cy="420.0" r="9" fill="#60f2d3" opacity="0.16"/>
+<circle cx="425.7" cy="420.0" r="5.1" fill="#60f2d3" opacity="1"/>
+<text x="39" y="467" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="start">Last 28 days</text>
+<circle cx="302.0" cy="460.0" r="5" fill="#60f2d3" opacity="1"/>
+<text x="316" y="467" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="start">Active day</text>
+<circle cx="610" cy="382" r="85" fill="none" stroke="#60f2d3" stroke-width="25" stroke-dasharray="323.59451436835025 534.0707511102648" stroke-dashoffset="0" transform="rotate(-90 610 382)"/>
+<circle cx="746.0" cy="311.0" r="6" fill="#60f2d3" opacity="1"/>
+<text x="762" y="318" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#f4f8ff" text-anchor="start">Python</text>
+<text x="1061" y="318" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" letter-spacing="0" fill="#a6bcd5" text-anchor="end">60.6%</text>
+<circle cx="610" cy="382" r="85" fill="none" stroke="#7aafff" stroke-width="25" stroke-dasharray="197.52514056474448 534.0707511102648" stroke-dashoffset="-323.59451436835025" transform="rotate(-90 610 382)"/>
+<circle cx="746.0" cy="348.0" r="6" fill="#7aafff" opacity="1"/>
+<text x="762" y="355" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#f4f8ff" text-anchor="start">Jupyter Notebook</text>
+<text x="1061" y="355" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" letter-spacing="0" fill="#a6bcd5" text-anchor="end">37.0%</text>
+<circle cx="610" cy="382" r="85" fill="none" stroke="#bba3ff" stroke-width="25" stroke-dasharray="10.17054728513528 534.0707511102648" stroke-dashoffset="-521.1196549330947" transform="rotate(-90 610 382)"/>
+<circle cx="746.0" cy="385.0" r="6" fill="#bba3ff" opacity="1"/>
+<text x="762" y="392" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#f4f8ff" text-anchor="start">HTML</text>
+<text x="1061" y="392" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" letter-spacing="0" fill="#a6bcd5" text-anchor="end">1.9%</text>
+<circle cx="610" cy="382" r="85" fill="none" stroke="#ffbb79" stroke-width="25" stroke-dasharray="1.3616010042656728 534.0707511102648" stroke-dashoffset="-531.29020221823" transform="rotate(-90 610 382)"/>
+<circle cx="746.0" cy="422.0" r="6" fill="#ffbb79" opacity="1"/>
+<text x="762" y="429" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#f4f8ff" text-anchor="start">PowerShell</text>
+<text x="1061" y="429" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" letter-spacing="0" fill="#a6bcd5" text-anchor="end">0.3%</text>
+<circle cx="610" cy="382" r="85" fill="none" stroke="#f585a3" stroke-width="25" stroke-dasharray="1.4189478877691786 534.0707511102648" stroke-dashoffset="-532.6518032224957" transform="rotate(-90 610 382)"/>
+<circle cx="746.0" cy="459.0" r="6" fill="#f585a3" opacity="1"/>
+<text x="762" y="466" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#f4f8ff" text-anchor="start">Other</text>
+<text x="1061" y="466" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" letter-spacing="0" fill="#a6bcd5" text-anchor="end">0.3%</text>
+<text x="610" y="383" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" letter-spacing="0" fill="#f4f8ff" text-anchor="middle">60.6%</text>
+<text x="610" y="412" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">Python</text>
+</g></svg>

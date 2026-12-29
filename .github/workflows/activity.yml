@@ -1,7 +1,7 @@
-name: Refresh public project activity
+name: Refresh public GitHub dashboard
 on:
   schedule:
-    - cron: "37 23 * * 2"
+    - cron: "37 5,11,17,23 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,15 +13,17 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
-      - name: Count public default-branch commits
+      - name: Build profile statistics and project history
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 -B scripts/activity.py
-      - name: Publish only the chart
         run: |
-          git add assets/activity.svg
+          python3 -B scripts/overview.py
+          python3 -B scripts/activity.py
+      - name: Publish only changed charts
+        run: |
+          git add assets/activity.svg assets/overview.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh public project activity"
+          git commit -m "Refresh public GitHub dashboard"
           git push origin HEAD:main
