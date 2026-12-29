@@ -4,6 +4,7 @@ from urllib.request import urlopen, Request
 from urllib.parse import urlencode
 from concurrent.futures import ThreadPoolExecutor
 import json
+import os
 from art import write, text, teal, white, dim, blue
 
 OWNER='meselekebede'
@@ -20,6 +21,8 @@ def counts(pair):
         query=urlencode(dict(since=start.isoformat(),until=end.isoformat(),per_page=100,page=page))
         request=Request(f'https://api.github.com/repos/{OWNER}/{repo}/commits?{query}',
                         headers={'User-Agent':'meselekebede-public-profile'})
+        if token := os.getenv("GH_TOKEN"):
+            request.add_header("Authorization", "Bearer " + token)
         with urlopen(request, timeout=35) as response:
             data=json.load(response)
         for item in data:
@@ -32,7 +35,7 @@ def counts(pair):
 
 def render(rows):
     last=end-timedelta(days=1)
-    period=f"{start:%d %b %Y} – {last:%d %b %Y}"
+    period=f"{start:%d %b %Y} â€“ {last:%d %b %Y}"
     total=sum(sum(row) for _,row in rows)
     b=[text(34,46,'PROJECT COMMITS',21,teal,700,2),text(1060,46,period,21,dim,500,0,'end')]
     for j in range(12):
@@ -47,7 +50,7 @@ def render(rows):
             b.append(f'<rect x="{269+58*j}" y="{y}" width="50" height="39" rx="7" fill="{c}"/>')
             if num:b.append(text(294+58*j,y+26,str(num),19,white if num<6 else '#081a2e',700,0,'middle'))
         b.append(text(1035,y+28,str(sum(row)),24,teal,700,0,'middle'))
-    write('activity',f'{total} public commits across four projects · {period}',1100,330,b)
+    write('activity',f'{total} public commits across four projects Â· {period}',1100,330,b)
     print(period,rows)
 
 if __name__=='__main__':
