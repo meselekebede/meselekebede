@@ -7,7 +7,7 @@
 </defs>
 <g clip-path="url(#frame)"><rect width="1100" height="520" fill="url(#bg)"/>
 <text x="39" y="51" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#60f2d3" text-anchor="start">GITHUB OVERVIEW</text>
-<text x="1061" y="51" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="end">29 Dec 2026</text>
+<text x="1061" y="51" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="end">30 Dec 2026</text>
 <text x="40" y="126" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="-1" fill="#f4f8ff" text-anchor="start">16</text>
 <text x="40" y="164" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="start">Public repos</text>
 <text x="308" y="126" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="-1" fill="#f4f8ff" text-anchor="start">20</text>
@@ -55,9 +55,9 @@
 <circle cx="369.3" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
 <circle cx="383.4" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
 <circle cx="397.5" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
-<circle cx="411.6" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
-<circle cx="425.7" cy="420.0" r="9" fill="#60f2d3" opacity="0.16"/>
-<circle cx="425.7" cy="420.0" r="5.1" fill="#60f2d3" opacity="1"/>
+<circle cx="411.6" cy="420.0" r="9" fill="#60f2d3" opacity="0.16"/>
+<circle cx="411.6" cy="420.0" r="5.1" fill="#60f2d3" opacity="1"/>
+<circle cx="425.7" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
 <text x="39" y="467" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="start">Last 28 days</text>
 <circle cx="302.0" cy="460.0" r="5" fill="#60f2d3" opacity="1"/>
 <text x="316" y="467" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="start">Active day</text>
