@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330" role="img">
-<title>59 public commits across four projects · 09 Oct 2026 – 31 Dec 2026</title>
+<title>59 public commits across four projects · 10 Oct 2026 – 01 Jan 2027</title>
 <defs>
 <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#091324"/><stop offset="1" stop-color="#102949"/></linearGradient>
 <linearGradient id="ink"><stop stop-color="#4588ff" stop-opacity="0"/><stop offset=".45" stop-color="#679dff"/><stop offset="1" stop-color="#54ffcf"/></linearGradient>
@@ -7,19 +7,19 @@
 </defs>
 <g clip-path="url(#frame)"><rect width="1100" height="330" fill="url(#bg)"/>
 <text x="34" y="46" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#60f2d3" text-anchor="start">PROJECT COMMITS</text>
-<text x="1060" y="46" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="end">09 Oct 2026 – 31 Dec 2026</text>
-<text x="294" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">09 Oct</text>
-<text x="352" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">16 Oct</text>
-<text x="410" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">23 Oct</text>
-<text x="468" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">30 Oct</text>
-<text x="526" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">06 Nov</text>
-<text x="584" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">13 Nov</text>
-<text x="642" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">20 Nov</text>
-<text x="700" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">27 Nov</text>
-<text x="758" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">04 Dec</text>
-<text x="816" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">11 Dec</text>
-<text x="874" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">18 Dec</text>
-<text x="932" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">25 Dec</text>
+<text x="1060" y="46" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="end">10 Oct 2026 – 01 Jan 2027</text>
+<text x="294" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">10 Oct</text>
+<text x="352" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">17 Oct</text>
+<text x="410" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">24 Oct</text>
+<text x="468" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">31 Oct</text>
+<text x="526" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">07 Nov</text>
+<text x="584" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">14 Nov</text>
+<text x="642" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">21 Nov</text>
+<text x="700" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">28 Nov</text>
+<text x="758" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">05 Dec</text>
+<text x="816" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">12 Dec</text>
+<text x="874" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">19 Dec</text>
+<text x="932" y="96" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="middle">26 Dec</text>
 <text x="1035" y="96" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1" fill="#7aafff" text-anchor="middle">TOTAL</text>
 <text x="34" y="139" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" letter-spacing="0" fill="#f4f8ff" text-anchor="start">Dense retrieval</text>
 <rect x="269" y="112" width="50" height="39" rx="7" fill="#1c3552"/>
@@ -35,9 +35,9 @@
 <text x="758" y="138" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="0" fill="#081a2e" text-anchor="middle">13</text>
 <rect x="791" y="112" width="50" height="39" rx="7" fill="#1c3552"/>
 <rect x="849" y="112" width="50" height="39" rx="7" fill="#60f2d3"/>
-<text x="874" y="138" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="0" fill="#081a2e" text-anchor="middle">14</text>
+<text x="874" y="138" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="0" fill="#081a2e" text-anchor="middle">17</text>
 <rect x="907" y="112" width="50" height="39" rx="7" fill="#60f2d3"/>
-<text x="932" y="138" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="0" fill="#081a2e" text-anchor="middle">27</text>
+<text x="932" y="138" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="0" fill="#081a2e" text-anchor="middle">24</text>
 <text x="1035" y="140" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="0" fill="#60f2d3" text-anchor="middle">55</text>
 <text x="34" y="188" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" letter-spacing="0" fill="#f4f8ff" text-anchor="start">Risk modelling</text>
 <rect x="269" y="161" width="50" height="39" rx="7" fill="#1c3552"/>

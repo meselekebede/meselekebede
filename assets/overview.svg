@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img">
-<title>16 Public repos, 23 Contributions, 5 Active days, 0 Stars earned. Current streak 2, best 2. Python 61.2%, Jupyter Notebook 36.4%, HTML 1.9%, PowerShell 0.3%, Other 0.3%</title>
+<title>16 Public repos, 23 Contributions, 5 Active days, 0 Stars earned. Current streak 0, best 2. Python 61.2%, Jupyter Notebook 36.4%, HTML 1.9%, PowerShell 0.3%, Other 0.3%</title>
 <defs>
 <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#091324"/><stop offset="1" stop-color="#102949"/></linearGradient>
 <linearGradient id="ink"><stop stop-color="#4588ff" stop-opacity="0"/><stop offset=".45" stop-color="#679dff"/><stop offset="1" stop-color="#54ffcf"/></linearGradient>
@@ -7,7 +7,7 @@
 </defs>
 <g clip-path="url(#frame)"><rect width="1100" height="520" fill="url(#bg)"/>
 <text x="39" y="51" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#60f2d3" text-anchor="start">GITHUB OVERVIEW</text>
-<text x="1061" y="51" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="end">31 Dec 2026</text>
+<text x="1061" y="51" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="end">01 Jan 2027</text>
 <text x="40" y="126" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="-1" fill="#f4f8ff" text-anchor="start">16</text>
 <text x="40" y="164" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="start">Public repos</text>
 <text x="308" y="126" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="-1" fill="#f4f8ff" text-anchor="start">23</text>
@@ -23,7 +23,7 @@
 <polyline points="476.0,236.0 476.0,487.0" stroke="#294363" stroke-width="2" opacity="1" fill="none" />
 <text x="39" y="251" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="1.8" fill="#60f2d3" text-anchor="start">CONTRIBUTION STREAK</text>
 <text x="514" y="251" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="1.8" fill="#60f2d3" text-anchor="start">LANGUAGE MIX</text>
-<text x="39" y="334" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="0" fill="#60f2d3" text-anchor="start">2</text>
+<text x="39" y="334" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="0" fill="#60f2d3" text-anchor="start">0</text>
 <text x="80" y="332" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="start">days</text>
 <text x="39" y="369" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="500" letter-spacing="0" fill="#f4f8ff" text-anchor="start">Current</text>
 <text x="231" y="334" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="0" fill="#f4f8ff" text-anchor="start">2</text>
@@ -53,11 +53,11 @@
 <circle cx="341.1" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
 <circle cx="355.2" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
 <circle cx="369.3" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
-<circle cx="383.4" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
+<circle cx="383.4" cy="420.0" r="9" fill="#60f2d3" opacity="0.16"/>
+<circle cx="383.4" cy="420.0" r="5.1" fill="#60f2d3" opacity="1"/>
 <circle cx="397.5" cy="420.0" r="9" fill="#60f2d3" opacity="0.16"/>
 <circle cx="397.5" cy="420.0" r="5.1" fill="#60f2d3" opacity="1"/>
-<circle cx="411.6" cy="420.0" r="9" fill="#60f2d3" opacity="0.16"/>
-<circle cx="411.6" cy="420.0" r="5.1" fill="#60f2d3" opacity="1"/>
+<circle cx="411.6" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
 <circle cx="425.7" cy="420.0" r="5.1" fill="#355372" opacity="1"/>
 <text x="39" y="467" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" letter-spacing="0" fill="#a6bcd5" text-anchor="start">Last 28 days</text>
 <circle cx="302.0" cy="460.0" r="5" fill="#60f2d3" opacity="1"/>
